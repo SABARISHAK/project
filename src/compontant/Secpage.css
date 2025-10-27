@@ -1,0 +1,82 @@
+ .sareeimg {
+     display: flex;
+     position: relative;
+     width: 70%;
+     height: 70%;
+     border-radius: 20px;
+     transition: transform 0.3s, box-shadow 0.3s;
+     border: 0.5px solid rgb(58, 57, 57);
+ }
+
+ .sareeimg:hover {
+     transform: scale(1.07);
+     box-shadow: 0 4px 24px rgba(218, 165, 32, 0.4);
+     cursor: pointer;
+ }
+
+ .sareeimg.animated {
+     opacity: 0;
+     transform: translateY(40px);
+     animation: fadeUp 1s ease forwards;
+ }
+
+ @keyframes fadeUp {
+     to {
+         opacity: 1;
+         transform: translateY(0);
+     }
+ }
+
+ .mainbox_sec {
+     opacity: 0;
+     transform: translateY(40px);
+     animation: secFadeIn 0.8s ease forwards;
+ }
+
+ .fast_salling {
+     text-align: center;
+     margin-top: 3%;
+   
+ }
+
+ @keyframes secFadeIn {
+     to {
+         opacity: 1;
+         transform: translateY(0);
+     }
+ }
+
+ .mainbox_secimg {
+     position: relative;
+     padding: 5%;
+     height: max-content;
+ }
+ .saree_title {
+     text-align: center;
+ }
+ .sareename1{
+    position: relative;
+    top: 10%;
+    font-size: medium;
+
+ }
+ .price_saree{
+    margin-top: 15%;
+ }
+ @media(max-width:540px){
+    .sareeimg {
+     width: 100%;
+     height: 40%;
+     border-radius: 30px;
+     transition: transform 0.3s, box-shadow 0.3s;
+     border: 0.5px solid rgb(101, 96, 96);
+ }
+ .price_saree{
+    margin-top: 65%;
+ }
+ .sareename1{
+    font-size: x-small;
+ }
+ }
+
+
